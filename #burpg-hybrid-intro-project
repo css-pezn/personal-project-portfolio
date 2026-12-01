@@ -1,0 +1,178 @@
+<!--
+  PROJECT README TEMPLATE: BURPG Hybrid Intro Project (HIP)
+  - Anything in [square brackets] is a blank for you to fill in.
+  - Delete sections you don't need and remove these comments when finished.
+  - Check with BURPG leadership before publishing anything from the private project wiki.
+-->
+ 
+# BURPG Hybrid Intro Project (HIP)
+ 
+> Team introductory hybrid rocket engine project with Boston University Rocket Propulsion Group (BURPG), where I worked on the electronics and control system.
+ 
+![Engine, test stand, or team photo]([docs/images/hero.jpg])
+ 
+[![Team](https://img.shields.io/badge/Team-BURPG-red)]()
+[![KiCad](https://img.shields.io/badge/EDA-KiCad-314CB0?logo=kicad&logoColor=white)](https://www.kicad.org/)
+[![MCU](https://img.shields.io/badge/MCU-Arduino%20Nano%20ESP32-00979D?logo=arduino&logoColor=white)]()
+[![Status](https://img.shields.io/badge/Status-[In%20progress%20%7C%20Complete]-blue)]()
+ 
+---
+ 
+## Table of Contents
+ 
+- [Overview](#overview)
+- [Design Constraints](#design-constraints)
+- [Electronics Architecture](#electronics-architecture)
+- [Schematic](#schematic)
+- [Firmware](#firmware)
+- [Safety Design](#safety-design)
+- [Testing](#testing)
+- [Results](#results)
+- [Lessons Learned](#lessons-learned)
+- [Repository Structure](#repository-structure)
+- [Contact](#contact)
+---
+ 
+## Overview
+ 
+**Goal:** [What the HIP is: a team-based introduction to hybrid rocket propulsion, what you were to design, build, and test.]
+ 
+**Team:** [Sub-team (electronics / propulsion / structures), size, mentors.]
+ 
+**My role:** Electronics: [schematic design, component selection, firmware, wiring, testing].
+ 
+**Outcome:** [One line: e.g., "Designed a solenoid and ignition control board that [was tested / flew / ...]."]
+ 
+---
+ 
+## Design Constraints
+ 
+The project was run under a shared set of requirements.
+ 
+| Parameter | Value |
+|---|---|
+| Chamber pressure | 80 psia |
+| Optimization (ambient) pressure | 2.1 psia (nozzle optimized for 45,000 ft) |
+| Sea-level pressure | 14.7 psia |
+| Chamber temperature | 3250 K |
+| Mass flow rate | 13 g/s |
+| Exhaust molecular mass | 22.195 g/mol |
+| Specific heat ratio (k) | 1.13 |
+| Largest nozzle diameter | 1.05 in |
+| Factor of safety | 2 (yield) / 3 (ultimate) |
+ 
+**Electronics constraints**
+ 
+| Constraint | Value |
+|---|---|
+| Solenoid supply | 12 V |
+| E-match supply | 12 V |
+| Controller logic | 5 V Arduino |
+| Maximum Arduino Vin | 12 V |
+ 
+---
+ 
+## Electronics Architecture
+ 
+![Block diagram]([docs/images/block-diagram.png])
+ 
+| Subsystem | Implementation |
+|---|---|
+| Controller | Arduino Nano ESP32 |
+| Solenoid driver | IRLZ44N logic-level MOSFET, low-side switch, 1N5819 flyback diode |
+| Ignition | [E-match circuit: switching device, current limiting, arming scheme] |
+| Power | 12 V rail with [fuse rating] fuse and bulk capacitor |
+| Data logging | SD card module (6-pin) |
+| Thrust measurement | HX711 load cell amplifier + [load cell model] |
+| Operator interface | Red button (`BUTT`), status LED, [other] |
+ 
+**Key design decisions**
+- **Low-side MOSFET driver:** [Why: a logic-level FET driven from 3.3 V/5 V logic, gate resistor and pull-down values.]
+- **Flyback protection:** [Why the diode is needed and how it was selected.]
+- **Power rail protection:** [Fuse sizing and bulk capacitance rationale.]
+- **Logic level:** [Handling the 5 V / 3.3 V boundaries between the Arduino, SD module and HX711.]
+---
+ 
+## Schematic
+ 
+![KiCad schematic]([docs/images/schematic.png])
+ 
+PDF: [`hardware/schematic.pdf`](hardware/schematic.pdf) · KiCad project: [`hardware/kicad/`](hardware/kicad/)
+ 
+**Bill of materials:** [`hardware/bom.csv`](hardware/bom.csv)
+ 
+---
+ 
+## Firmware
+ 
+- **Platform:** Arduino Nano ESP32, [Arduino IDE / PlatformIO]
+- **What it does:** [State machine: idle → armed → fire sequence → logging → safe.]
+- **Data logged:** [Load cell thrust, timestamps, [others] to SD.]
+- **Libraries:** [HX711 library], [SD], [others]
+```
+firmware/
+└── hip_controller/
+    └── hip_controller.ino
+```
+ 
+---
+ 
+## Safety Design
+ 
+*(Keep this high-level; follow your team's range safety rules.)*
+ 
+- **Arming scheme:** [How the system is kept safe until deliberately armed.]
+- **Fail-safe states:** [What happens on power loss or reset: e.g., solenoid default state.]
+- **Electrical protection:** [Fuse, reverse-polarity protection, flyback, wiring practices.]
+- **Procedures and reviews:** [Checklists, design reviews, sign-offs.]
+---
+ 
+## Testing
+ 
+| Test | Purpose | Result |
+|---|---|---|
+| Continuity and power-up | Verify wiring and rails | [...] |
+| Solenoid actuation (bench) | Verify driver and flyback | [...] |
+| Load cell calibration | Calibrate the HX711 | [...] |
+| SD logging | Confirm logging at [x] Hz | [...] |
+| [Ignition circuit test with dummy load] | [...] | [...] |
+| [System integration / cold flow] | [...] | [...] |
+ 
+---
+ 
+## Results
+ 
+[What happened in testing or on test day, key numbers, plots, photos.]
+ 
+![Data plot]([docs/images/data.png])
+ 
+---
+ 
+## Lessons Learned
+ 
+- [Technical: e.g., grounding, noise on the load cell, SD write timing.]
+- [Process: design reviews, documentation, working with other sub-teams.]
+- [What you'd do differently next time.]
+---
+ 
+## Repository Structure
+ 
+```
+burpg-hybrid-intro-project/
+├── hardware/
+│   ├── kicad/
+│   ├── schematic.pdf
+│   └── bom.csv
+├── firmware/
+├── docs/
+│   └── images/
+└── README.md
+```
+ 
+---
+ 
+## Contact
+ 
+**[Your Name]** · [you@bu.edu] · [LinkedIn URL]
+Back to my [portfolio]([link-to-main-portfolio-repo]).
+ 
