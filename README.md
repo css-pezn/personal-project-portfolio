@@ -25,8 +25,8 @@ Right now I'm learning RF Engineering and building a software defined radio (SDR
  
 | Project | What it is | Tech | Links |
 |---|---|---|---|
-| **[TPS Data Acquisition Board](#tps-data-acquisition-board)** | Multi-channel DAQ PCB for hypersonic thermal protection system testing | KiCad, STM32, ADC, signal conditioning | [Repo]([url]) · [Report]([url]) |
-| **[4-bit ALU (EC311)](#4-bit-alu-verilog)** | 4-bit ALU in Verilog with ripple vs. carry-lookahead adders | Verilog, [Vivado/Quartus], testbenches | [Repo]([url]) |
+| **[TPS Data Acquisition Board](#tps-data-acquisition-board)** | Multi-channel DAQ PCB for hypersonic thermal protection system testing | KiCad, STM32, ADC, signal conditioning |
+| **[4-bit ALU](#4-bit-alu-verilog)** | 4-bit ALU in Verilog with ripple vs. carry-lookahead adders | Verilog, Vivado, testbenches | [Repo]([url]) |
 | **[Whack-a-Mole Reflex Game](#whack-a-mole-reflex-game)** | [One-line description] | Arduino, FSR sensors, [other] | [Repo]([url]) |
 | **[BURPG Hybrid Intro Project](#burpg-hybrid-intro-project)** | Team hybrid rocket project: chamber/solenoid/ignition electronics | Arduino, 12V solenoid, e-match | [Repo]([url]) |
 | **[Your next project]** | [Description] | [Tech] | [Repo]([url]) |
