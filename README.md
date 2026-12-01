@@ -15,9 +15,9 @@ PCB design · Embedded systems · Power electronics · Signal conditioning
  
 ## 👋 About Me
  
-My name is Caleb, a Junior at BU studying Electrical Engineering. I am interested in the defense industry. I am part of the BU Rocket Propulsion group and BU Army ROTC.
+My name is Caleb, a Junior at BU studying Electrical Engineering. I am interested in the defense industry. I am part of the BU Rocket Propulsion Group and BU Army ROTC.
  
-Right now I'm learning RF Engineering and building a software radio reciever. I'm most interested in PCB Design, signal conditioning and embedded electronics.
+Right now I'm learning RF Engineering and building a software defined radio (SDR) reciever. I'm most interested in PCB Design, signal conditioning and embedded electronics.
  
 ---
  
