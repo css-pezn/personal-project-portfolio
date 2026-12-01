@@ -1,13 +1,13 @@
 
 <div align="center">
-# [Caleb Stevens]
+# Caleb Stevens
  
-**Electrical Engineering @ Boston University** · [Class of 2028]
+**Electrical Engineering @ Boston University** · Class of 2028
  
 PCB design · Embedded systems · Power electronics · Signal conditioning
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-[handle]-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/[handle])
-[![Email](https://img.shields.io/badge/Email-[you@bu.edu]-D14836?logo=gmail&logoColor=white)](mailto:[you@bu.edu])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-[handle]-0A66C2?logo=linkedin&logoColor=white)](www.linkedin.com/in/calebstevens15)
+[![Email](https://img.shields.io/badge/Email-[you@bu.edu]-D14836?logo=gmail&logoColor=white)](mailto:[css@bu.edu])
 [![Resume](https://img.shields.io/badge/Resume-PDF-informational)]([link-to-resume.pdf])
 [![Website](https://img.shields.io/badge/Website-[yoursite]-black)]([https://yoursite.com])
  
@@ -16,9 +16,9 @@ PCB design · Embedded systems · Power electronics · Signal conditioning
  
 ## 👋 About Me
  
-[2–3 sentences: who you are, what kind of engineering you love, and what you're looking for (internships, co-ops, research, full-time).]
+My name is Caleb, a Junior at BU studying Electrical Engineering. I am interested in the defense industry. I am part of the BU Rocket Propulsion group and BU Army ROTC.
  
-Right now I'm [what you're currently building or learning]. I'm most interested in [area 1], [area 2] and [area 3].
+Right now I'm learning RF Engineering and building a software radio reciever. I'm most interested in PCB Design, signal conditioning and embedded electronics.
  
 ---
  
