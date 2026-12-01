@@ -9,7 +9,6 @@ PCB design · Embedded systems · Power electronics · Signal conditioning
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-[handle]-0A66C2?logo=linkedin&logoColor=white)](www.linkedin.com/in/calebstevens15)
 [![Email](https://img.shields.io/badge/Email-[you@bu.edu]-D14836?logo=gmail&logoColor=white)](mailto:css@bu.edu)
 [![Resume](https://img.shields.io/badge/Resume-PDF-informational)]([link-to-resume.pdf])
-[![Website](https://img.shields.io/badge/Website-[yoursite]-black)]([https://yoursite.com])
  
 </div>
 ---
@@ -26,8 +25,7 @@ Right now I'm learning RF Engineering and building a software radio reciever. I'
  
 | Project | What it is | Tech | Links |
 |---|---|---|---|
-| **[TPS Data Acquisition Board](#tps-data-acquisition-board)** | Multi-channel DAQ PCB for hypersonic thermal protection system testing | KiCad, [MCU/ADC], signal conditioning | [Repo]([url]) · [Report]([url]) |
-| **[FPV Drone Build](#fpv-drone-build)** | [One-line description] | [Flight controller], [ESC], power electronics | [Repo]([url]) |
+| **[TPS Data Acquisition Board](#tps-data-acquisition-board)** | Multi-channel DAQ PCB for hypersonic thermal protection system testing | KiCad, STM32, ADC, signal conditioning | [Repo]([url]) · [Report]([url]) |
 | **[4-bit ALU (EC311)](#4-bit-alu-verilog)** | 4-bit ALU in Verilog with ripple vs. carry-lookahead adders | Verilog, [Vivado/Quartus], testbenches | [Repo]([url]) |
 | **[Whack-a-Mole Reflex Game](#whack-a-mole-reflex-game)** | [One-line description] | Arduino, FSR sensors, [other] | [Repo]([url]) |
 | **[BURPG Hybrid Intro Project](#burpg-hybrid-intro-project)** | Team hybrid rocket project: chamber/solenoid/ignition electronics | Arduino, 12V solenoid, e-match | [Repo]([url]) |
