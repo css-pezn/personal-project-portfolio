@@ -7,7 +7,7 @@
 PCB design · Embedded systems · Power electronics · Signal conditioning
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-[handle]-0A66C2?logo=linkedin&logoColor=white)](www.linkedin.com/in/calebstevens15)
-[![Email](https://img.shields.io/badge/Email-[you@bu.edu]-D14836?logo=gmail&logoColor=white)](mailto:[css@bu.edu])
+[![Email](https://img.shields.io/badge/Email-[you@bu.edu]-D14836?logo=gmail&logoColor=white)](mailto:css@bu.edu)
 [![Resume](https://img.shields.io/badge/Resume-PDF-informational)]([link-to-resume.pdf])
 [![Website](https://img.shields.io/badge/Website-[yoursite]-black)]([https://yoursite.com])
  
